@@ -1,0 +1,313 @@
+week,units,category,defects
+1,1230,Solder bridge,6
+1,1230,Missing component,1
+1,1230,Connector damage,3
+1,1230,Firmware load fail,4
+1,1230,Cosmetic,1
+1,1230,No fault found,0
+2,1167,Solder bridge,11
+2,1167,Missing component,1
+2,1167,Connector damage,4
+2,1167,Firmware load fail,2
+2,1167,Cosmetic,0
+2,1167,No fault found,1
+3,1283,Solder bridge,5
+3,1283,Missing component,4
+3,1283,Connector damage,2
+3,1283,Firmware load fail,0
+3,1283,Cosmetic,0
+3,1283,No fault found,2
+4,1228,Solder bridge,4
+4,1228,Missing component,2
+4,1228,Connector damage,3
+4,1228,Firmware load fail,0
+4,1228,Cosmetic,2
+4,1228,No fault found,2
+5,1205,Solder bridge,3
+5,1205,Missing component,1
+5,1205,Connector damage,3
+5,1205,Firmware load fail,1
+5,1205,Cosmetic,0
+5,1205,No fault found,1
+6,1260,Solder bridge,5
+6,1260,Missing component,3
+6,1260,Connector damage,4
+6,1260,Firmware load fail,1
+6,1260,Cosmetic,1
+6,1260,No fault found,0
+7,1221,Solder bridge,5
+7,1221,Missing component,2
+7,1221,Connector damage,4
+7,1221,Firmware load fail,0
+7,1221,Cosmetic,0
+7,1221,No fault found,0
+8,1184,Solder bridge,5
+8,1184,Missing component,4
+8,1184,Connector damage,0
+8,1184,Firmware load fail,0
+8,1184,Cosmetic,1
+8,1184,No fault found,2
+9,1227,Solder bridge,4
+9,1227,Missing component,1
+9,1227,Connector damage,2
+9,1227,Firmware load fail,1
+9,1227,Cosmetic,2
+9,1227,No fault found,4
+10,1234,Solder bridge,7
+10,1234,Missing component,0
+10,1234,Connector damage,1
+10,1234,Firmware load fail,2
+10,1234,Cosmetic,1
+10,1234,No fault found,3
+11,1219,Solder bridge,5
+11,1219,Missing component,6
+11,1219,Connector damage,4
+11,1219,Firmware load fail,0
+11,1219,Cosmetic,4
+11,1219,No fault found,1
+12,1179,Solder bridge,8
+12,1179,Missing component,4
+12,1179,Connector damage,3
+12,1179,Firmware load fail,0
+12,1179,Cosmetic,0
+12,1179,No fault found,3
+13,1228,Solder bridge,6
+13,1228,Missing component,2
+13,1228,Connector damage,0
+13,1228,Firmware load fail,0
+13,1228,Cosmetic,1
+13,1228,No fault found,2
+14,1219,Solder bridge,5
+14,1219,Missing component,2
+14,1219,Connector damage,3
+14,1219,Firmware load fail,0
+14,1219,Cosmetic,1
+14,1219,No fault found,2
+15,1128,Solder bridge,5
+15,1128,Missing component,6
+15,1128,Connector damage,1
+15,1128,Firmware load fail,1
+15,1128,Cosmetic,2
+15,1128,No fault found,4
+16,1219,Solder bridge,6
+16,1219,Missing component,3
+16,1219,Connector damage,2
+16,1219,Firmware load fail,2
+16,1219,Cosmetic,3
+16,1219,No fault found,0
+17,1220,Solder bridge,4
+17,1220,Missing component,2
+17,1220,Connector damage,2
+17,1220,Firmware load fail,0
+17,1220,Cosmetic,2
+17,1220,No fault found,2
+18,1217,Solder bridge,1
+18,1217,Missing component,1
+18,1217,Connector damage,2
+18,1217,Firmware load fail,2
+18,1217,Cosmetic,1
+18,1217,No fault found,1
+19,1270,Solder bridge,5
+19,1270,Missing component,2
+19,1270,Connector damage,6
+19,1270,Firmware load fail,3
+19,1270,Cosmetic,0
+19,1270,No fault found,5
+20,1181,Solder bridge,3
+20,1181,Missing component,2
+20,1181,Connector damage,0
+20,1181,Firmware load fail,1
+20,1181,Cosmetic,1
+20,1181,No fault found,0
+21,1247,Solder bridge,8
+21,1247,Missing component,3
+21,1247,Connector damage,2
+21,1247,Firmware load fail,1
+21,1247,Cosmetic,2
+21,1247,No fault found,1
+22,1234,Solder bridge,2
+22,1234,Missing component,3
+22,1234,Connector damage,0
+22,1234,Firmware load fail,1
+22,1234,Cosmetic,1
+22,1234,No fault found,2
+23,1211,Solder bridge,6
+23,1211,Missing component,2
+23,1211,Connector damage,2
+23,1211,Firmware load fail,3
+23,1211,Cosmetic,1
+23,1211,No fault found,2
+24,1180,Solder bridge,5
+24,1180,Missing component,4
+24,1180,Connector damage,1
+24,1180,Firmware load fail,0
+24,1180,Cosmetic,0
+24,1180,No fault found,2
+25,1140,Solder bridge,5
+25,1140,Missing component,2
+25,1140,Connector damage,1
+25,1140,Firmware load fail,0
+25,1140,Cosmetic,1
+25,1140,No fault found,3
+26,1175,Solder bridge,10
+26,1175,Missing component,3
+26,1175,Connector damage,1
+26,1175,Firmware load fail,3
+26,1175,Cosmetic,3
+26,1175,No fault found,3
+27,1182,Solder bridge,4
+27,1182,Missing component,6
+27,1182,Connector damage,0
+27,1182,Firmware load fail,3
+27,1182,Cosmetic,0
+27,1182,No fault found,0
+28,1239,Solder bridge,1
+28,1239,Missing component,2
+28,1239,Connector damage,0
+28,1239,Firmware load fail,2
+28,1239,Cosmetic,3
+28,1239,No fault found,1
+29,1185,Solder bridge,2
+29,1185,Missing component,1
+29,1185,Connector damage,3
+29,1185,Firmware load fail,0
+29,1185,Cosmetic,1
+29,1185,No fault found,1
+30,1202,Solder bridge,13
+30,1202,Missing component,2
+30,1202,Connector damage,4
+30,1202,Firmware load fail,3
+30,1202,Cosmetic,1
+30,1202,No fault found,1
+31,1202,Solder bridge,23
+31,1202,Missing component,3
+31,1202,Connector damage,1
+31,1202,Firmware load fail,4
+31,1202,Cosmetic,1
+31,1202,No fault found,0
+32,1205,Solder bridge,17
+32,1205,Missing component,2
+32,1205,Connector damage,2
+32,1205,Firmware load fail,2
+32,1205,Cosmetic,1
+32,1205,No fault found,0
+33,1182,Solder bridge,12
+33,1182,Missing component,2
+33,1182,Connector damage,2
+33,1182,Firmware load fail,1
+33,1182,Cosmetic,2
+33,1182,No fault found,0
+34,1267,Solder bridge,25
+34,1267,Missing component,3
+34,1267,Connector damage,2
+34,1267,Firmware load fail,1
+34,1267,Cosmetic,0
+34,1267,No fault found,2
+35,1180,Solder bridge,16
+35,1180,Missing component,0
+35,1180,Connector damage,3
+35,1180,Firmware load fail,4
+35,1180,Cosmetic,1
+35,1180,No fault found,3
+36,1223,Solder bridge,23
+36,1223,Missing component,3
+36,1223,Connector damage,3
+36,1223,Firmware load fail,2
+36,1223,Cosmetic,3
+36,1223,No fault found,4
+37,1224,Solder bridge,15
+37,1224,Missing component,0
+37,1224,Connector damage,1
+37,1224,Firmware load fail,0
+37,1224,Cosmetic,1
+37,1224,No fault found,1
+38,1246,Solder bridge,3
+38,1246,Missing component,1
+38,1246,Connector damage,5
+38,1246,Firmware load fail,1
+38,1246,Cosmetic,0
+38,1246,No fault found,1
+39,1221,Solder bridge,3
+39,1221,Missing component,1
+39,1221,Connector damage,2
+39,1221,Firmware load fail,1
+39,1221,Cosmetic,0
+39,1221,No fault found,4
+40,1221,Solder bridge,1
+40,1221,Missing component,3
+40,1221,Connector damage,1
+40,1221,Firmware load fail,1
+40,1221,Cosmetic,2
+40,1221,No fault found,1
+41,1219,Solder bridge,3
+41,1219,Missing component,1
+41,1219,Connector damage,4
+41,1219,Firmware load fail,0
+41,1219,Cosmetic,0
+41,1219,No fault found,2
+42,1186,Solder bridge,1
+42,1186,Missing component,3
+42,1186,Connector damage,1
+42,1186,Firmware load fail,3
+42,1186,Cosmetic,2
+42,1186,No fault found,2
+43,1215,Solder bridge,2
+43,1215,Missing component,4
+43,1215,Connector damage,4
+43,1215,Firmware load fail,0
+43,1215,Cosmetic,1
+43,1215,No fault found,3
+44,1178,Solder bridge,0
+44,1178,Missing component,5
+44,1178,Connector damage,0
+44,1178,Firmware load fail,2
+44,1178,Cosmetic,0
+44,1178,No fault found,1
+45,1262,Solder bridge,3
+45,1262,Missing component,2
+45,1262,Connector damage,4
+45,1262,Firmware load fail,1
+45,1262,Cosmetic,1
+45,1262,No fault found,3
+46,1144,Solder bridge,4
+46,1144,Missing component,2
+46,1144,Connector damage,2
+46,1144,Firmware load fail,3
+46,1144,Cosmetic,2
+46,1144,No fault found,4
+47,1205,Solder bridge,0
+47,1205,Missing component,6
+47,1205,Connector damage,2
+47,1205,Firmware load fail,1
+47,1205,Cosmetic,1
+47,1205,No fault found,1
+48,1203,Solder bridge,3
+48,1203,Missing component,3
+48,1203,Connector damage,5
+48,1203,Firmware load fail,1
+48,1203,Cosmetic,1
+48,1203,No fault found,2
+49,1159,Solder bridge,2
+49,1159,Missing component,3
+49,1159,Connector damage,5
+49,1159,Firmware load fail,0
+49,1159,Cosmetic,2
+49,1159,No fault found,1
+50,1210,Solder bridge,1
+50,1210,Missing component,5
+50,1210,Connector damage,2
+50,1210,Firmware load fail,4
+50,1210,Cosmetic,0
+50,1210,No fault found,0
+51,1198,Solder bridge,1
+51,1198,Missing component,2
+51,1198,Connector damage,2
+51,1198,Firmware load fail,2
+51,1198,Cosmetic,1
+51,1198,No fault found,2
+52,1190,Solder bridge,3
+52,1190,Missing component,1
+52,1190,Connector damage,5
+52,1190,Firmware load fail,1
+52,1190,Cosmetic,1
+52,1190,No fault found,2
